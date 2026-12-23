@@ -1,4 +1,5 @@
 # 明鉴 · 在线考试系统
+# 源码获取：https://mbd.pub/o/bread/YZaZmJdraA==
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square\&logo=python\&logoColor=white)
 
